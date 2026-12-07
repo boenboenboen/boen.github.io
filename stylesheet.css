@@ -428,3 +428,27 @@ h2 {
     padding: 0 16px;
   }
 }
+/* Paper layout without thumbnails */
+.paper {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+}
+
+.paper-media {
+  display: none;
+}
+
+.paper-info {
+  padding: 12px 16px;
+}
+
+/* Keep paper layout consistent on mobile */
+@media (max-width: 640px) {
+  .paper {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .paper-info {
+    padding: 12px 16px;
+  }
+}
