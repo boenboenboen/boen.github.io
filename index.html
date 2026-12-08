@@ -22,6 +22,78 @@
     <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" type="text/css" href="stylesheet.css">
+
+    <style>
+      /* Colorful publication cards */
+      .publications {
+        display: grid;
+        gap: 14px;
+      }
+
+      .publications .paper {
+        display: block;
+        overflow: hidden;
+        border: 1px solid #dbe4f0;
+        border-left: 5px solid #6b8fc9;
+        border-radius: 10px;
+        background: #f8faff;
+        box-shadow: 0 2px 8px rgba(35, 55, 85, 0.045);
+        transition: transform 0.18s ease, box-shadow 0.18s ease;
+      }
+
+      .publications .paper:nth-child(4n + 1) {
+        border-color: #d8e3f4;
+        border-left-color: #527bbd;
+        background: #f7f9fe;
+      }
+
+      .publications .paper:nth-child(4n + 2) {
+        border-color: #d6e9e4;
+        border-left-color: #4d9a83;
+        background: #f6fbf9;
+      }
+
+      .publications .paper:nth-child(4n + 3) {
+        border-color: #eee1d2;
+        border-left-color: #c18a50;
+        background: #fdfaf6;
+      }
+
+      .publications .paper:nth-child(4n + 4) {
+        border-color: #e4dcef;
+        border-left-color: #8b70b5;
+        background: #faf8fd;
+      }
+
+      .publications .paper:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 16px rgba(35, 55, 85, 0.09);
+      }
+
+      .publications .paper-media {
+        display: none;
+      }
+
+      .publications .paper-info {
+        padding: 16px 19px;
+      }
+
+      .publications .papertitle {
+        margin-bottom: 7px;
+        line-height: 1.45;
+      }
+
+      .publications .paper-authors,
+      .publications .paper-venue {
+        line-height: 1.55;
+      }
+
+      @media (max-width: 640px) {
+        .publications .paper-info {
+          padding: 13px 15px;
+        }
+      }
+    </style>
   </head>
 
   <body>
@@ -32,7 +104,7 @@
           <p>
             I am an incoming Ph.D. student in the Individualized Interdisciplinary Program at
             <a href="https://hkust.edu.hk/">The Hong Kong University of Science and Technology (HKUST)</a>,
-            starting in February 2027. I received a dual bachelor's degrees from
+            starting in February 2027. I received dual bachelor's degrees from
             <a href="https://www.dukekunshan.edu.cn/">Duke Kunshan University</a> and
             <a href="https://duke.edu/">Duke University</a>.
           </p>
@@ -69,7 +141,7 @@
         </p>
       </section>
 
-      <section class="papers">
+      <section class="papers publications">
 
         <article class="paper">
           <div class="paper-media"></div>
